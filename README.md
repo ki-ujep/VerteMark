@@ -3,7 +3,7 @@
 
 VerteMark je nástroj pro anotaci rentgenových snímků za účelem strojového učení.
 
-Program a návod na instalaci jsou k dispozici v sekci [Releases](https://gitlab.odas.ujep.cz/putah/vertemark/-/releases).
+**Stažení a návod na k instalaci jsou k dispozici v sekci [Releases](https://gitlab.odas.ujep.cz/putah/vertemark/-/releases).**
 
 ### Aktuální funkčnost
 * Extrahování DICOM (PNG, JSON)
