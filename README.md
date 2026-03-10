@@ -5,6 +5,10 @@ VerteMark je nástroj pro anotaci rentgenových snímků za účelem strojového
 
 **Stažení a návod na k instalaci jsou k dispozici v sekci [Releases](https://gitlab.odas.ujep.cz/putah/vertemark/-/releases).**
 
+### Motivace pro vznik
+
+Software VerteMark slouží k tvorbě anotací na RTG snímcích krční páteře. Uživatel v něm může snadno a přehledně označovat klíčové body na jednotlivých obratlech, které se následně využívají pro úlohy segmentace a detekce klíčových bodů. Kromě toho umožňuje také anotovat meziobratlovou fúzi, respektive oblast obsahující implantát. Program vznikl pro účely projektu Digitech s cílem umožnit lékařskému týmu rychle a konzistentně vytvářet kvalitní anotace RTG snímků. Software byl navržen s ohledem na specifické požadavky projektu a typ anotací používaných při analýze krční páteře, což umožňuje efektivnější práci než při využití obecného anotovacího softwaru.
+
 ### Aktuální funkčnost
 * Extrahování DICOM (PNG, JSON)
 * Anotování
